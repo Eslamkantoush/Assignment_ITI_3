@@ -1,0 +1,53 @@
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: #272222;
+            padding: 10px 0;
+            z-index: 1000;
+        }
+        
+        ul.navbar {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            text-align: left;
+        }
+        
+        ul.navbar li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+        
+        ul.navbar li a {
+            text-decoration: none;
+            color: #ffffff;
+            padding: 8px 15px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        ul.navbar li a:hover {
+            background-color: #3c7b50;
+        }
+
+        ul.navbar li a.active {
+            background-color: green; /* Green background for active link */
+            color: white;
+        }
+        
+        body {
+            padding-top: 60px; /* To account for fixed navbar */
+            font-family: Arial, sans-serif;
+            line-height: 2;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        p {
+            margin: 50px 0;
+        }
+        
+    

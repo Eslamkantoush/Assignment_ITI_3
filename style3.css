@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    font-family: "Lucida Calligraphy", cursive;
+  }
+  
+  .header {
+    background-color: rgb(0, 255, 162);
+    padding: 20px;
+    text-align: center;
+    color: black;
+  }
+  
+  .header h1 {
+    font-size: 30px;
+    font-style: italic;
+  }
+  
+  .sidebar {
+    background-color: rgb(73, 226, 30);
+    width: 25%;
+    float: left;
+    padding: 15px;
+    height: 100vh;
+    box-sizing: border-box;
+  }
+  
+  .none-bullet-list {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .none-bullet-list li a {
+    display: block;
+    background-color: rgb(215, 140, 35);
+    color: rgb(85, 230, 82);
+    padding: 5px;
+    margin-bottom: 5px;
+    text-decoration: none;
+  }
+  
+  .none-bullet-list li a:hover{
+    display: block;
+    background-color: rgb(85, 230, 82);
+    color: rgb(215, 140, 35);
+    padding: 5px;
+    margin-bottom: 5px;
+    text-decoration: none;
+  }
+  
+  #loginform {
+    border: 2px dashed rgb(70, 47, 20);
+    margin-bottom: 20px;
+    padding: 10px;
+  }
+  
+  input[type="text"] {
+    background-color: red(7785, 185, 170);
+  }
+  
+  input[type="text"]:focus {
+    background-color: rgba(255, 255, 255, 0.685);
+  }
+  
+  .main-content {
+    background-color: pink;
+    float: left;
+    width: 75%;
+    padding: 20px;
+    box-sizing: border-box;
+    color: red;
+  }
+  
+  .tabled-bordered {
+    display: inline-block;
+    border: 1px solid black;
+    padding: 5px 10px;
+    margin-right: 5px;
+  }
+  
+  #aboutus::after {
+    content: " Read this";
+    color: rgb(85, 85, 58);
+  }
+  
